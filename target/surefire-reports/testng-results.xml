@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-07-10T15:48:06 IST" name="Suite" finished-at="2026-07-10T15:48:26 IST" duration-ms="20919">
+    <groups>
+    </groups>
+    <test started-at="2026-07-10T15:48:06 IST" name="Test" finished-at="2026-07-10T15:48:26 IST" duration-ms="20919">
+      <class name="com.mystore.testcases.TC_FirstPage">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.mystore.testcases.TC_FirstPage@149e0f5d]" started-at="2026-07-10T15:48:08 IST" name="setup" finished-at="2026-07-10T15:48:23 IST" duration-ms="14725" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="enterName()[pri:0, instance:com.mystore.testcases.TC_FirstPage@149e0f5d]" started-at="2026-07-10T15:48:23 IST" name="enterName" finished-at="2026-07-10T15:48:26 IST" duration-ms="3126" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- enterName -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.mystore.testcases.TC_FirstPage@149e0f5d]" started-at="2026-07-10T15:48:26 IST" name="tearDown" finished-at="2026-07-10T15:48:26 IST" duration-ms="402" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.mystore.testcases.TC_FirstPage -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
